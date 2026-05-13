@@ -81,8 +81,6 @@ E:\Git\ThinkWeather
   ios/
   lib/
   test/
-  web/
-  windows/
   server/
   docs/
     THINKWEATHER_MIGRATION_PLAN.md

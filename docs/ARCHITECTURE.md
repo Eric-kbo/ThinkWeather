@@ -14,8 +14,6 @@ ThinkWeather/
   ios/
   lib/
   test/
-  web/
-  windows/
   server/
   docs/
   ai-loop/
