@@ -1,36 +1,36 @@
-# ThinkWeather Development Rule
+# ThinkWeather 开发规则
 
-## Use This File For
+## 这个文件适用于
 
-- implementation
-- refactoring
-- wiring app structure
-- provider integration
+- 功能实现
+- 重构
+- 应用结构接线
+- 提供方接入
 
-## Development Workflow
+## 开发工作流
 
-1. read `common.md` and `improve.md`
-2. identify affected layers
-3. map the dependency chain before editing
-4. implement the smallest sound version
-5. validate and summarize
+1. 阅读 `common.md` 和 `improve.md`
+2. 识别受影响的层级
+3. 在编辑前梳理依赖链
+4. 实现最小但可靠的版本
+5. 做验证并给出总结
 
-## Architecture Expectations
+## 架构期望
 
-Prefer this flow:
+优先采用以下流向：
 
 `widget/page -> feature state/view model -> use case -> repository/service -> provider adapter`
 
-Avoid:
+避免以下做法：
 
 - widget -> HTTP client
 - widget -> map SDK
 - widget -> weather SDK
-- use case -> raw provider JSON
+- use case -> 原始 provider JSON
 
-## Feature Boundaries
+## 功能边界
 
-Expected feature modules:
+预期的功能模块：
 
 - `weather`
 - `map`
@@ -39,25 +39,25 @@ Expected feature modules:
 - `alerts`
 - `settings`
 
-Do not invent new top-level product modules casually.
+不要随意发明新的顶层产品模块。
 
-## Provider Rules
+## 提供方规则
 
-- every new provider integration must define a clear interface
-- every provider adapter must normalize units and condition codes
-- fallback behavior should be declared when a provider fails
+- 每个新增的 provider 接入都必须定义清晰接口
+- 每个 provider adapter 都必须归一化单位和天气状态码
+- provider 失败时的回退行为应被明确声明
 
-## State Rules
+## 状态规则
 
-- state should be explicit
-- loading, success, empty, and error should be modelled intentionally
-- route weather state should preserve user input across failures when practical
+- 状态表达应明确
+- loading、success、empty、error 应被有意识地建模
+- 在可行时，路线天气状态应在失败后保留用户输入
 
-## Validation
+## 验证
 
-Run what is appropriate for the changed scope when available:
+在可用时，按变更范围运行合适的验证：
 
 - `flutter analyze`
 - `flutter test`
 
-If validation cannot be run, say so clearly.
+如果无法运行验证，要明确说明。

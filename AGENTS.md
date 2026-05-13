@@ -1,12 +1,12 @@
-# ThinkWeather Agent Entry
+# ThinkWeather Agent 入口
 
-This file is a lightweight entrypoint for all coding agents.
+这个文件是所有编码代理使用的轻量入口。
 
-The project rules themselves are not maintained here. The single source of truth is the combination of `docs/` and `ai-loop/`.
+项目规则本身不在这里维护。唯一可信来源是 `docs/` 和 `ai-loop/` 的组合。
 
-## Read Order
+## 阅读顺序
 
-Before starting any task, read in this order:
+开始任何任务前，请按以下顺序阅读：
 
 1. `/docs/PRODUCT.md`
 2. `/docs/ROADMAP.md`
@@ -15,22 +15,22 @@ Before starting any task, read in this order:
 5. `/docs/ACCEPTANCE.md`
 6. `/ai-loop/common.md`
 7. `/ai-loop/improve.md`
-8. One task-specific rule:
-   - product or design work: `/ai-loop/product.md`
-   - implementation work: `/ai-loop/dev.md`
-   - testing or verification: `/ai-loop/test.md`
-   - code review: `/ai-loop/review.md`
-   - review arbitration: `/ai-loop/judge.md`
+8. 一个任务专用规则文件：
+   - 产品或设计工作：`/ai-loop/product.md`
+   - 实现类工作：`/ai-loop/dev.md`
+   - 测试或验证：`/ai-loop/test.md`
+   - 代码评审：`/ai-loop/review.md`
+   - 评审裁定：`/ai-loop/judge.md`
 
-## Core Principles
+## 核心原则
 
-1. ThinkWeather is weather-first, not map-first.
-2. The first launch region is mainland China.
-3. The app must remain ad-free.
-4. Map providers and weather providers must stay decoupled.
-5. UI must never call third-party SDKs or APIs directly.
-6. Do not expand MVP scope without explicit approval.
-7. Every user-facing flow must have loading, error, and empty states.
-8. All user-facing strings must support localization.
-9. API keys must never be hardcoded.
-10. Prefer small, composable changes over broad speculative work.
+1. ThinkWeather 是天气优先，而不是地图优先。
+2. 首发区域是中国大陆。
+3. 应用必须保持无广告。
+4. 地图提供方与天气提供方必须解耦。
+5. UI 层绝不能直接调用第三方 SDK 或 API。
+6. 未经明确批准，不要扩大 MVP 范围。
+7. 每个面向用户的流程都必须具备加载、错误和空状态。
+8. 所有面向用户的文案都必须支持本地化。
+9. API Key 绝不能硬编码。
+10. 优先采用小而可组合的改动，而不是大范围的推测性修改。

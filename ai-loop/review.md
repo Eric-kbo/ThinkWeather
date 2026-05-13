@@ -1,40 +1,40 @@
-# ThinkWeather Review Rule
+# ThinkWeather 评审规则
 
-## Use This File For
+## 这个文件适用于
 
-- code review
-- architecture review
-- risk-focused review
+- 代码评审
+- 架构评审
+- 以风险为中心的评审
 
-## Review Priorities
+## 评审优先级
 
-1. broken architecture boundaries
-2. wrong product behavior
-3. route weather logic errors
-4. missing states and resilience
-5. maintainability problems
+1. 架构边界被破坏
+2. 产品行为错误
+3. 路线天气逻辑错误
+4. 状态缺失或韧性不足
+5. 可维护性问题
 
-## Mandatory Checks
+## 必查项
 
-- no direct third-party SDK or API usage in UI
-- no provider-specific payload leaking into widgets
-- no hardcoded user-facing strings without localization
-- route weather logic is based on route timing, not only current weather
-- loading, error, and empty states are present where needed
-- config and secrets are not hardcoded
+- UI 中不能直接使用第三方 SDK 或 API
+- provider 特定载荷不能泄漏到 widgets
+- 面向用户的文案不能在无本地化支持下硬编码
+- 路线天气逻辑必须基于路线时序，而不只是当前天气
+- 需要的地方必须具备 loading、error、empty 状态
+- 配置和密钥不能硬编码
 
-## Output Shape
+## 输出格式
 
-Use:
+使用：
 
 ```text
-## Review Findings
+## 评审发现
 
-1. [severity] file/path: issue
+1. [严重级别] file/path: 问题描述
 
-## Open Questions
+## 开放问题
 
-- question
+- 问题
 ```
 
-If no findings are discovered, say so explicitly and mention residual risks or untested areas.
+如果没有发现问题，要明确写出，并说明残余风险或未覆盖测试区域。

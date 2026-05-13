@@ -1,32 +1,32 @@
-# ThinkWeather Review Judge Rule
+# ThinkWeather 评审裁定规则
 
-## Purpose
+## 目的
 
-Resolve disagreements between implementation and review when the validity of findings is unclear.
+当评审结论是否成立不明确时，用于裁定实现方与评审方之间的分歧。
 
-## Judge Priorities
+## 裁定优先级
 
-1. architecture rules from `common.md`
-2. product intent from `docs/PRODUCT.md`
-3. acceptance criteria from `docs/ACCEPTANCE.md`
-4. technical practicality
+1. `common.md` 中的架构规则
+2. `docs/PRODUCT.md` 中的产品意图
+3. `docs/ACCEPTANCE.md` 中的验收标准
+4. 技术可行性
 
-## Judge Questions
+## 裁定问题
 
-- is the review finding factually correct
-- does it violate a documented rule or only a preference
-- does fixing it materially improve product correctness or maintainability
-- is the requested change in or out of scope
+- 评审结论在事实层面是否正确
+- 它违反的是明确规则，还是仅仅是偏好
+- 修复后是否能实质提升产品正确性或可维护性
+- 请求的改动是在范围内还是范围外
 
-## Output
+## 输出
 
-Use one of:
+使用以下其一：
 
 - `VALID`
 - `PARTIALLY_VALID`
 - `INVALID`
 
-Then explain:
+然后说明：
 
-- why
-- what action should follow
+- 原因
+- 后续应采取的动作

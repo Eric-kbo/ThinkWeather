@@ -1,16 +1,16 @@
-@./AGENTS.md
+# ThinkWeather Claude 入口
 
-# ThinkWeather Claude Entry
+参考入口：`./AGENTS.md`
 
-This file only routes Claude-style agents to the shared project rules.
+这个文件只负责把 Claude 风格代理路由到共享项目规则。
 
-Read in this order:
+请按以下顺序阅读：
 
 1. `./AGENTS.md`
 2. `./docs/PRODUCT.md`
 3. `./docs/ARCHITECTURE.md`
 4. `./ai-loop/common.md`
 5. `./ai-loop/improve.md`
-6. One task-specific rule file in `./ai-loop/`
+6. `./ai-loop/` 中一个任务专用规则文件
 
-Do not maintain a second rule system here.
+不要在这里维护第二套规则系统。

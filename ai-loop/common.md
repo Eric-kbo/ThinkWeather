@@ -1,20 +1,20 @@
-# ThinkWeather Common Rules
+# ThinkWeather 通用规则
 
-## Purpose
+## 目的
 
-This file is the shared rule set for all agents working in ThinkWeather.
+这个文件是所有在 ThinkWeather 中工作的代理共享规则集。
 
-Entry files such as `AGENTS.md` and `CLAUDE.md` should stay small. The real rules live here and in the other files under `ai-loop/`.
+像 `AGENTS.md` 和 `CLAUDE.md` 这样的入口文件应保持精简。真正的规则定义在这里以及 `ai-loop/` 下的其他文件中。
 
-## Project Context
+## 项目上下文
 
-- product type: weather-first map and route planning app
-- first launch region: mainland China
-- future direction: international-ready architecture
-- business model: ad-free, likely free plus paid plan later
-- main technical requirement: decouple map providers and weather providers
+- 产品类型：天气优先的地图与路线规划应用
+- 首发区域：中国大陆
+- 后续方向：面向国际化扩展的架构
+- 商业模式：无广告，后续可能是免费加付费方案
+- 主要技术要求：地图提供方与天气提供方解耦
 
-## Standard Read Order
+## 标准阅读顺序
 
 1. `docs/PRODUCT.md`
 2. `docs/ROADMAP.md`
@@ -23,55 +23,55 @@ Entry files such as `AGENTS.md` and `CLAUDE.md` should stay small. The real rule
 5. `docs/ACCEPTANCE.md`
 6. `ai-loop/common.md`
 7. `ai-loop/improve.md`
-8. one role-specific rule file
+8. 一个角色专用规则文件
 
-## Default Workflow
+## 默认工作流
 
-1. understand the exact scope
-2. inspect affected files and boundaries
-3. prefer the smallest coherent change
-4. preserve provider decoupling
-5. validate when practical
-6. summarize changes, validation, and risks
+1. 先理解精确范围
+2. 检查受影响文件和边界
+3. 优先选择最小且完整的改动
+4. 保持提供方解耦
+5. 在可行时做验证
+6. 总结改动、验证和风险
 
-## Shared Hard Rules
+## 共享硬规则
 
-### Product
+### 产品
 
-- ThinkWeather is weather-first, not map-first
-- route weather is a core differentiator, not a side widget
-- do not expand MVP scope without approval
+- ThinkWeather 是天气优先，而不是地图优先
+- 路线天气是核心差异点，不是附属小组件
+- 未经批准不要扩大 MVP 范围
 
-### Architecture
+### 架构
 
-- UI must not call third-party SDKs or APIs directly
-- provider-specific payloads must be normalized before use cases and UI
-- map and weather integrations must sit behind adapters or repositories
-- route weather must reason about arrival-time weather
+- UI 层不得直接调用第三方 SDK 或 API
+- 提供方特定载荷在进入 use case 和 UI 前必须完成归一化
+- 地图和天气集成必须位于 adapter 或 repository 之后
+- 路线天气必须基于到达时间的天气进行推理
 
-### Flutter Direction
+### Flutter 方向
 
-- Flutter stable
-- `flutter_riverpod` for app state
-- `go_router` for navigation
-- `dio` for network access
-- modular localization under `lib/l10n/locales/<lang>/<module>.dart`
-- theme tokens under `lib/shared/themes/`
+- 使用 Flutter stable
+- 应用状态使用 `flutter_riverpod`
+- 路由导航使用 `go_router`
+- 网络访问使用 `dio`
+- 本地化按模块放在 `lib/l10n/locales/<lang>/<module>.dart`
+- 主题令牌放在 `lib/shared/themes/`
 
-### Code Quality
+### 代码质量
 
-- avoid hardcoded secrets
-- avoid hardcoded user-facing strings
-- avoid mixing app logic into widgets
-- prefer explicit types over `dynamic`
-- prefer reusable shared widgets for cross-feature components
+- 避免硬编码密钥
+- 避免硬编码面向用户的文案
+- 避免把应用逻辑混进 widgets
+- 相比 `dynamic`，优先显式类型
+- 跨功能复用组件优先使用共享 widgets
 
 ### UX
 
-- every user flow should have loading, error, and empty states where relevant
-- route weather output must include clear summary text
-- weather risk must be explainable, not only color-coded
+- 每个用户流程都应在适用处具备加载、错误和空状态
+- 路线天气输出必须包含清晰摘要文案
+- 天气风险必须可解释，而不只是颜色编码
 
-## Repository Intent
+## 仓库定位
 
-This repository should be treated as a fresh product built on a reused engineering playbook, not as a direct fork of `cigar-hub-M`.
+这个仓库应被视为一个基于复用工程方法论重新搭建的新产品，而不是 `cigar-hub-M` 的直接分叉。

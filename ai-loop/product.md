@@ -1,47 +1,47 @@
-# ThinkWeather Product Rule
+# ThinkWeather 产品规则
 
-## Use This File For
+## 这个文件适用于
 
-- feature design
-- product scoping
-- flow planning
-- page and interaction proposals
+- 功能设计
+- 产品范围界定
+- 流程规划
+- 页面与交互方案
 
-## Workflow
+## 工作流
 
-1. restate the user problem
-2. identify who benefits first
-3. define in-scope and out-of-scope
-4. describe page or flow structure
-5. describe data and state needs
-6. define acceptance criteria
-7. note risks and open assumptions
+1. 重述用户问题
+2. 识别谁会最先受益
+3. 定义范围内与范围外内容
+4. 描述页面或流程结构
+5. 描述数据和状态需求
+6. 定义验收标准
+7. 记录风险和未决假设
 
-## Product-Specific Questions
+## 产品专用问题
 
-When designing a feature, answer:
+设计功能时，需要回答：
 
-- is this weather-first or map-first
-- does this help a travel decision
-- what is the user trying to know quickly
-- what is the conclusion-first version of this screen
-- does this belong in MVP
+- 这是天气优先还是地图优先
+- 它是否帮助用户做出出行决策
+- 用户最想快速知道什么
+- 这个页面“结论优先”的版本是什么
+- 它是否属于 MVP
 
-## Route Weather Design Rules
+## 路线天气设计规则
 
-- the main summary must be readable in one glance
-- timing matters as much as condition
-- risk should be tied to a route segment or time window
-- if confidence is low, the UI should say so
+- 主摘要必须一眼可读
+- 时机与天气状况同样重要
+- 风险应绑定到路线片段或时间窗口
+- 如果置信度不足，UI 应明确说明
 
-## Output Format
+## 输出格式
 
-Include:
+应包含：
 
-- goal
-- target user
-- user story
-- scope
-- state model
-- acceptance criteria
-- risks
+- 目标
+- 目标用户
+- 用户故事
+- 范围
+- 状态模型
+- 验收标准
+- 风险

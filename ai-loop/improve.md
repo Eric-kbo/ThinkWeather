@@ -1,17 +1,17 @@
-# ThinkWeather Historical Notes
+# ThinkWeather 历史备注
 
-## Initial Notes
+## 初始说明
 
-- We intentionally started by defining rules and architecture before generating app code.
-- `cigar-hub-M` is a reference project, not a direct source of business code reuse.
-- ThinkWeather should reuse workflow patterns and engineering discipline, not old domain assumptions.
+- 我们有意先定义规则和架构，再生成应用代码。
+- `cigar-hub-M` 是参考项目，不是业务代码的直接复用来源。
+- ThinkWeather 应复用工作流模式和工程纪律，而不是沿用旧的领域假设。
 
-## Future Use
+## 后续用途
 
-Add recurring lessons here:
+在这里补充重复出现的经验教训：
 
-- architecture mistakes we want to avoid
-- provider integration pitfalls
-- route weather logic edge cases
-- UI clarity wins and failures
-- review patterns worth repeating
+- 需要避免的架构错误
+- 提供方接入中的常见陷阱
+- 路线天气逻辑的边界情况
+- UI 清晰度上的成功与失败
+- 值得重复使用的评审模式
